@@ -8,7 +8,7 @@ import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
 import SEOMeta from '@/components/SEOMeta'
 
-const WA_NUMBER = '56941522980'
+const WA_NUMBER = '56941522980' // Updated for Cloudflare Pages
 
 export default function ServiceDetailPage() {
   const { serviceId } = useParams<{ serviceId: string }>()
