@@ -69,9 +69,9 @@ export const SERVICES: Service[] = [
   {
     id: 'redes-sociales-ia',
     icon: Share2,
-    title: 'Optimización 2 RRSS con IA',
+    title: 'Optimización 2 RRSS',
     problem: '¿Tus redes sociales tienen seguidores pero no generan ventas reales?',
-    executiveSummary: 'Se optimizan 2 de tus redes sociales con contenido generado con IA. Bios que convierten, 12 piezas listas para publicar. Entrega en 7 días hábiles.',
+    executiveSummary: 'Se optimizan 2 de tus redes sociales con contenido generado. Bios que convierten, 12 piezas listas para publicar. Entrega en 7 días hábiles.',
     fullDescription: 'Optimización completa de 2 redes sociales (Instagram, Facebook, TikTok, LinkedIn): bios con keywords para algoritmos e IA, plan de contenido mensual con piezas IA, y estrategia de hashtags para maximizar el alcance orgánico.',
     features: [
       '✓ Optimización completa de 2 redes sociales a elección',
@@ -93,7 +93,7 @@ export const SERVICES: Service[] = [
     image: '/icono-rrss-ia.png',
     detailImage: '/ss-rrss-ia.png',
     cta: 'Ver más →',
-    whatsappMessage: 'Hola Edilio, me interesa optimizar mis redes sociales con IA ($100.000). ¿Podemos hablar?'
+    whatsappMessage: 'Hola Edilio, me interesa optimizar mis redes sociales ($100.000). ¿Podemos hablar?'
   },
   {
     id: 'pagina-web-basica',
@@ -216,9 +216,9 @@ export const SERVICES: Service[] = [
   {
     id: 'fabrica-contenido',
     icon: Video,
-    title: 'Fábrica de Contenido RRSS con IA',
+    title: 'Fábrica de Contenido RRSS',
     problem: '¿Quieres publicar de forma consistente pero no tienes tiempo?',
-    executiveSummary: 'Contenido mensual profesional con IA: diseño, copywriting y estrategia. Primer lote en 5 días hábiles.',
+    executiveSummary: 'Contenido mensual profesional: diseño, copywriting y estrategia. Primer lote en 5 días hábiles.',
     fullDescription: 'Producción mensual de contenido con IA + estrategia de marketing. Posts, historias, carruseles y videos cortos alineados a tu marca y objetivos de venta.',
     features: [
       '✓ 12 piezas de contenido hecho con IA al mes',
@@ -240,7 +240,7 @@ export const SERVICES: Service[] = [
     image: '/icono-fabrica.png',
     detailImage: '/ss-fabrica.png',
     cta: 'Ver más →',
-    whatsappMessage: 'Hola Edilio, me interesa la Fábrica de Contenido RRSS con IA ($150.000/mes oferta). ¿Podemos hablar?'
+    whatsappMessage: 'Hola Edilio, me interesa la Fábrica de Contenido RRSS ($150.000/mes oferta). ¿Podemos hablar?'
   },
   {
     id: 'gestion-ads',

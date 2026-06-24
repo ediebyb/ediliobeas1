@@ -87,6 +87,46 @@ export default function AboutSection() {
               ))}
             </motion.div>
 
+            {/* Team Collaborator Section */}
+            <motion.div variants={fadeInUp} className="pt-6">
+              <h3 className="text-lg font-bold text-brand-dark mb-3">🤝 Equipo Colaborador</h3>
+              <p className="text-gray-600 text-sm mb-4">
+                Para proyectos complejos que requieren profundidad técnica y personalización total, se coordina una red de profesionales especializados que trabajan bajo mi gestión.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div className="bg-blue-50 p-3 rounded-lg border border-blue-100">
+                  <div className="text-2xl mb-1">👨‍💻</div>
+                  <h4 className="font-bold text-brand-dark text-sm">Ingeniero Informático</h4>
+                  <p className="text-xs text-gray-600">Arquitectura de sistemas</p>
+                </div>
+                <div className="bg-green-50 p-3 rounded-lg border border-green-100">
+                  <div className="text-2xl mb-1">💻</div>
+                  <h4 className="font-bold text-brand-dark text-sm">Programador</h4>
+                  <p className="text-xs text-gray-600">Desarrollo web y apps</p>
+                </div>
+                <div className="bg-purple-50 p-3 rounded-lg border border-purple-100">
+                  <div className="text-2xl mb-1">📣</div>
+                  <h4 className="font-bold text-brand-dark text-sm">Publicista</h4>
+                  <p className="text-xs text-gray-600">Estrategia de campañas</p>
+                </div>
+                <div className="bg-pink-50 p-3 rounded-lg border border-pink-100">
+                  <div className="text-2xl mb-1">🎨</div>
+                  <h4 className="font-bold text-brand-dark text-sm">Diseñador Gráfico</h4>
+                  <p className="text-xs text-gray-600">Identidad visual</p>
+                </div>
+                <div className="bg-orange-50 p-3 rounded-lg border border-orange-100">
+                  <div className="text-2xl mb-1">💬</div>
+                  <h4 className="font-bold text-brand-dark text-sm">Community Manager</h4>
+                  <p className="text-xs text-gray-600">Gestión de redes</p>
+                </div>
+                <div className="bg-[#05121F] p-3 rounded-lg border border-[#C5A059]/30">
+                  <div className="text-2xl mb-1">🎯</div>
+                  <h4 className="font-bold text-white text-sm">Edilio Beas</h4>
+                  <p className="text-xs text-[#C5A059]">Líder de proyecto</p>
+                </div>
+              </div>
+            </motion.div>
+
             {/* CTA — full width rectangular, below all text */}
             <motion.div variants={fadeInUp} className="pt-4">
               <a

@@ -2,8 +2,6 @@ import Navigation from '@/components/Navigation'
 import HeroSection from '@/components/HeroSection'
 import ClientsSection from '@/components/ClientsSection'
 import ServicesSection from '@/components/ServicesSection'
-import ExecutionModelSection from '@/components/ExecutionModelSection'
-import TeamSection from '@/components/TeamSection'
 import AboutSection from '@/components/AboutSection'
 import TestimonialsSection from '@/components/TestimonialsSection'
 import BlogPreviewSection from '@/components/BlogPreviewSection'
@@ -22,12 +20,6 @@ export default function HomePage() {
         <ClientsSection />
         <section id="servicios">
           <ServicesSection />
-        </section>
-        <section id="modelo-ejecucion">
-          <ExecutionModelSection />
-        </section>
-        <section id="equipo-colaborador">
-          <TeamSection />
         </section>
         <section id="sobre-mi">
           <AboutSection />

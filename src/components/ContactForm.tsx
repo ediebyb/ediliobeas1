@@ -219,7 +219,7 @@ export default function ContactForm() {
           className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30 transition-colors duration-200 text-gray-700"
         >
           <option value="">Selecciona un servicio</option>
-          <optgroup label="🤖 Servicios con IA">
+          <optgroup label="🤖 Servicios Impulsados por IA">
             <option value="Google Perfil Empresa">🗺️ Google Perfil Empresa - $130.000</option>
             <option value="WhatsApp Business Pro">💬 WhatsApp Business Pro - $100.000</option>
             <option value="Optimización 2 RRSS + IA">📱 Optimización 2 RRSS + IA - $100.000</option>
