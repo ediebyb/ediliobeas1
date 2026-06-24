@@ -16,6 +16,9 @@ export default function ServiceDetailPage() {
   const [relatedIdx, setRelatedIdx] = useState(0)
   const relatedTimer = useRef<NodeJS.Timeout | null>(null)
 
+  const service = SERVICES.find((s) => s.id === serviceId)
+  if (!service) return <Navigate to="/servicios" replace />
+
   // Auto-rotate related services carousel
   useEffect(() => {
     relatedTimer.current = setInterval(() => {
@@ -23,9 +26,6 @@ export default function ServiceDetailPage() {
     }, 3000)
     return () => { if (relatedTimer.current) clearInterval(relatedTimer.current) }
   }, [service?.id])
-
-  const service = SERVICES.find((s) => s.id === serviceId)
-  if (!service) return <Navigate to="/servicios" replace />
 
   const IconComponent = service.icon
   const isPosicionamiento = POSICIONAMIENTO_IDS.includes(service.id)
@@ -187,19 +187,16 @@ export default function ServiceDetailPage() {
                 <div>
                   <h3 className="text-sm font-semibold text-white/60 uppercase tracking-widest mb-3">Otros servicios</h3>
                   <div className="grid grid-cols-3 gap-2">
-                    {visibleRelated.map((s) => {
-                      const Icon = s.icon
-                      return (
-                        <Link key={s.id} to={`/servicios/${s.id}`}
-                          className="group bg-white/5 border border-white/10 hover:border-[#C5A059]/50 rounded-xl p-3 transition-all duration-200 hover:bg-[#C5A059]/10 flex flex-col items-center gap-2 text-center"
-                        >
-                          <div className="w-12 h-12 rounded-lg overflow-hidden bg-[#C5A059]/10 flex items-center justify-center group-hover:scale-110 transition-transform">
-                            <img src={s.image} alt={s.title} className="w-full h-full object-contain p-1" />
-                          </div>
-                          <span className="text-white text-xs line-clamp-2 group-hover:text-[#C5A059] transition-colors leading-tight">{s.title}</span>
-                        </Link>
-                      )
-                    })}
+                    {visibleRelated.map((s) => (
+                      <Link key={s.id} to={`/servicios/${s.id}`}
+                        className="group bg-white/5 border border-white/10 hover:border-[#C5A059]/50 rounded-xl p-3 transition-all duration-200 hover:bg-[#C5A059]/10 flex flex-col items-center gap-2 text-center"
+                      >
+                        <div className="w-12 h-12 rounded-lg overflow-hidden bg-[#C5A059]/10 flex items-center justify-center group-hover:scale-110 transition-transform">
+                          <img src={s.image} alt={s.title} className="w-full h-full object-contain p-1" />
+                        </div>
+                        <span className="text-white text-xs line-clamp-2 group-hover:text-[#C5A059] transition-colors leading-tight">{s.title}</span>
+                      </Link>
+                    ))}
                   </div>
                   {related.length > 3 && (
                     <div className="flex justify-center gap-3 mt-3">
@@ -234,20 +231,17 @@ export default function ServiceDetailPage() {
               </div>
             </div>
             <div className="grid sm:grid-cols-3 gap-6">
-              {visibleRelated.map((s) => {
-                const Icon = s.icon
-                return (
-                  <Link key={s.id} to={`/servicios/${s.id}`}
-                    className="group bg-white/5 border border-white/10 hover:border-[#C5A059]/50 rounded-xl p-5 transition-all duration-300 hover:shadow-lg hover:shadow-[#C5A059]/10"
-                  >
-                    <div className="w-14 h-14 rounded-xl overflow-hidden bg-[#C5A059]/10 mb-3 group-hover:scale-110 transition-transform">
-                      <img src={s.image} alt={s.title} className="w-full h-full object-contain p-2" />
-                    </div>
-                    <h3 className="text-white font-semibold text-sm mb-2 line-clamp-2 group-hover:text-[#C5A059] transition-colors">{s.title}</h3>
-                    <p className="text-gray-400 text-xs line-clamp-2">{s.executiveSummary}</p>
-                  </Link>
-                )
-              })}
+              {visibleRelated.map((s) => (
+                <Link key={s.id} to={`/servicios/${s.id}`}
+                  className="group bg-white/5 border border-white/10 hover:border-[#C5A059]/50 rounded-xl p-5 transition-all duration-300 hover:shadow-lg hover:shadow-[#C5A059]/10"
+                >
+                  <div className="w-14 h-14 rounded-xl overflow-hidden bg-[#C5A059]/10 mb-3 group-hover:scale-110 transition-transform">
+                    <img src={s.image} alt={s.title} className="w-full h-full object-contain p-2" />
+                  </div>
+                  <h3 className="text-white font-semibold text-sm mb-2 line-clamp-2 group-hover:text-[#C5A059] transition-colors">{s.title}</h3>
+                  <p className="text-gray-400 text-xs line-clamp-2">{s.executiveSummary}</p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
