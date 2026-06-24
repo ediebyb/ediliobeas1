@@ -83,11 +83,13 @@ function ConsultoriaCarousel() {
 
 const CARTA = ['google-perfil', 'whatsapp-business', 'redes-sociales-ia', 'pagina-web-basica']
 const PACK = ['pack-posicionamiento']
-const ESTRATEGICOS = ['web-corporativa', 'ecommerce', 'fabrica-contenido', 'gestion-ads', 'app-movil', 'erp']
+const ESTRATEGICOS = ['web-corporativa', 'fabrica-contenido', 'gestion-ads']
+const COMPLEJOS = ['ecommerce', 'app-movil', 'erp']
 
 const carta = SERVICES.filter(s => CARTA.includes(s.id))
 const pack = SERVICES.filter(s => PACK.includes(s.id))
 const estrategicos = SERVICES.filter(s => ESTRATEGICOS.includes(s.id))
+const complejos = SERVICES.filter(s => COMPLEJOS.includes(s.id))
 
 export default function ServicesSection() {
   return (
@@ -179,9 +181,9 @@ export default function ServicesSection() {
                   {/* Pricing */}
                   <div className="flex flex-wrap items-end gap-4">
                     <div>
-                      <p className="text-gray-400 text-xs line-through">Precio normal: $455.000 CLP</p>
+                      <p className="text-gray-400 text-xs line-through">Precio normal: $490.000 CLP</p>
                       <p className="text-[#C5A059] font-bold text-3xl">$255.000 CLP</p>
-                      <p className="text-green-400 text-sm font-semibold">Ahorro: $200.000 CLP</p>
+                      <p className="text-green-400 text-sm font-semibold">Ahorro: $235.000 CLP vs. contratar los 4 servicios por separado</p>
                     </div>
                   </div>
                 </div>
@@ -217,11 +219,33 @@ export default function ServicesSection() {
         >
           <motion.div variants={fadeInUp} className="flex items-center gap-3 mb-6">
             <Tag size={16} className="text-brand-primary" />
-            <h3 className="text-lg font-bold text-brand-dark uppercase tracking-wide">Servicios Estratégicos <span className="text-[#C5A059] normal-case font-semibold">(Ofertas por Tiempo Limitado)</span></h3>
+            <h3 className="text-lg font-bold text-brand-dark uppercase tracking-wide">Servicios Estratégicos con IA <span className="text-[#C5A059] normal-case font-semibold">(Ofertas por Tiempo Limitado)</span></h3>
             <div className="flex-1 h-px bg-gray-200" />
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {estrategicos.map((service) => (
+              <motion.div key={service.id} variants={fadeInUp}>
+                <ServiceCard service={service} />
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
+        {/* PROYECTOS COMPLEJOS CON EQUIPO HUMANO */}
+        <motion.div
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-50px' }}
+          className="mt-10"
+        >
+          <motion.div variants={fadeInUp} className="flex items-center gap-3 mb-6">
+            <Tag size={16} className="text-brand-primary" />
+            <h3 className="text-lg font-bold text-brand-dark uppercase tracking-wide">Proyectos Complejos con Equipo Humano</h3>
+            <div className="flex-1 h-px bg-gray-200" />
+          </motion.div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {complejos.map((service) => (
               <motion.div key={service.id} variants={fadeInUp}>
                 <ServiceCard service={service} />
               </motion.div>

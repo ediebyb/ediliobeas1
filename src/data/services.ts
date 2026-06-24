@@ -3,7 +3,8 @@ import type { Service } from '@/types'
 
 // Groups for ServicesListPage
 export const POSICIONAMIENTO_IDS = ['google-perfil', 'whatsapp-business', 'redes-sociales-ia', 'pagina-web-basica', 'pack-posicionamiento']
-export const ESTRATEGICOS_IDS = ['web-corporativa', 'ecommerce', 'fabrica-contenido', 'gestion-ads', 'app-movil', 'erp']
+export const ESTRATEGICOS_IDS = ['web-corporativa', 'fabrica-contenido', 'gestion-ads']
+export const COMPLEJOS_IDS = ['ecommerce', 'app-movil', 'erp']
 
 export const SERVICES: Service[] = [
   // ─────────────── SERVICIOS DE POSICIONAMIENTO ───────────────
@@ -23,7 +24,7 @@ export const SERVICES: Service[] = [
       '✓ Link directo a WhatsApp — cero fricción entre búsqueda y venta'
     ],
     pricing: { basic: '$130.000 CLP', note: 'Precio fijo. No incluye impuestos.' },
-    timeline: '10 días hábiles',
+    timeline: '15-30 días',
     deliverables: [
       'Perfil 100% optimizado y verificado',
       'Estrategia de keywords locales documentada',
@@ -41,8 +42,8 @@ export const SERVICES: Service[] = [
     icon: MessageCircle,
     title: 'WhatsApp Business Pro',
     problem: '¿Pierdes tiempo respondiendo lo mismo 100 veces al día por WhatsApp?',
-    executiveSummary: 'Configuro tu WhatsApp Business como una máquina de ventas: catálogo visual, respuestas automáticas, mensajes de bienvenida y ausencia profesionales. Listo en 5 días hábiles.',
-    fullDescription: 'WhatsApp es el canal de ventas más importante para PyMEs en LATAM. Lo convierto en un sistema profesional: catálogo visual, plantillas de respuesta, mensajes automáticos fuera de horario, y flujos que guían al cliente desde la duda hasta la compra.',
+    executiveSummary: 'Se configura tu WhatsApp Business como una máquina de ventas: catálogo visual, respuestas automáticas, mensajes de bienvenida y ausencia profesionales. Listo en 5 días hábiles.',
+    fullDescription: 'WhatsApp es el canal de ventas más importante para PyMEs. Se configura como un sistema profesional: catálogo visual, plantillas de respuesta, mensajes automáticos fuera de horario, y flujos que guían al cliente desde la duda hasta la compra.',
     features: [
       '✓ Catálogo visual de productos/servicios directamente en WhatsApp',
       '✓ 5 plantillas de respuesta para las consultas más frecuentes',
@@ -52,7 +53,7 @@ export const SERVICES: Service[] = [
       '✓ Capacitación de uso para ti y tu equipo'
     ],
     pricing: { basic: '$100.000 CLP', note: 'Precio fijo. No incluye impuestos.' },
-    timeline: '10-15 días hábiles',
+    timeline: '3-5 días hábiles',
     deliverables: [
       'WhatsApp Business 100% configurado',
       'Catálogo de productos/servicios publicado',
@@ -70,7 +71,7 @@ export const SERVICES: Service[] = [
     icon: Share2,
     title: 'Optimización 2 RRSS con IA',
     problem: '¿Tus redes sociales tienen seguidores pero no generan ventas reales?',
-    executiveSummary: 'Optimizo 2 de tus redes sociales con contenido generado con IA. Bios que convierten, 12 piezas listas para publicar. Entrega en 7 días hábiles.',
+    executiveSummary: 'Se optimizan 2 de tus redes sociales con contenido generado con IA. Bios que convierten, 12 piezas listas para publicar. Entrega en 7 días hábiles.',
     fullDescription: 'Optimización completa de 2 redes sociales (Instagram, Facebook, TikTok, LinkedIn): bios con keywords para algoritmos e IA, plan de contenido mensual con piezas IA, y estrategia de hashtags para maximizar el alcance orgánico.',
     features: [
       '✓ Optimización completa de 2 redes sociales a elección',
@@ -81,7 +82,7 @@ export const SERVICES: Service[] = [
       '✓ Capacitación básica para mantener la estrategia'
     ],
     pricing: { basic: '$100.000 CLP', note: 'Precio fijo. No incluye impuestos. Gestión mensual disponible por separado.' },
-    timeline: '7 días hábiles',
+    timeline: '5-7 días hábiles',
     deliverables: [
       'Auditoría de ambas redes con informe de oportunidades',
       'Bios optimizadas en ambas plataformas',
@@ -110,7 +111,7 @@ export const SERVICES: Service[] = [
       '✓ SEO básico para que Google te indexe'
     ],
     pricing: { basic: '$160.000 CLP', note: 'Precio fijo. No incluye impuestos. Dominio y hosting (~$30.000/año) no incluidos.' },
-    timeline: '15-30 días hábiles',
+    timeline: 'Máx. 30 días hábiles',
     deliverables: [
       'Página web profesional publicada',
       'Integración WhatsApp + formulario',
@@ -228,7 +229,7 @@ export const SERVICES: Service[] = [
       '✓ Reporte mensual de métricas y ajuste de estrategia'
     ],
     pricing: { original: '$200.000 CLP/mes', discounted: '$150.000 CLP/mes', note: 'Oferta por tiempo limitado. No incluye publicidad pagada.' },
-    timeline: 'Primera entrega en 7 días hábiles',
+    timeline: 'Entrega continua (primer contenido en 7 días)',
     deliverables: [
       'Calendario editorial mensual',
       '12-20 piezas listas para publicar',
@@ -257,7 +258,7 @@ export const SERVICES: Service[] = [
       '✓ Reporte semanal: alcance, clics, costo por lead y ROAS'
     ],
     pricing: { original: '$250.000 CLP/mes', discounted: '$200.000 CLP/mes', note: 'Oferta por tiempo limitado. Presupuesto publicitario se acuerda por separado.' },
-    timeline: 'Campañas activas en 5 días hábiles',
+    timeline: 'Primeros resultados en 15-30 días',
     deliverables: [
       'Campañas activas en Meta y/o Google',
       'Pixel e integraciones de conversión instaladas',
@@ -286,7 +287,7 @@ export const SERVICES: Service[] = [
       '✓ Publicación en Google Play Store'
     ],
     pricing: { basic: 'Cotización', note: 'Precio según funcionalidades. Sin compromiso.' },
-    timeline: 'Según complejidad (mínimo 30 días hábiles)',
+    timeline: '45-60 días hábiles',
     deliverables: [
       'App publicada en Google Play Store',
       'Diseño UX/UI profesional',
@@ -315,7 +316,7 @@ export const SERVICES: Service[] = [
       '✓ Soporte y actualizaciones por 1 año'
     ],
     pricing: { basic: 'Cotización', note: 'Inversión única, sin mensualidades. Solicita cotización gratuita.' },
-    timeline: 'Según complejidad (mínimo 40 días hábiles)',
+    timeline: '45-60 días hábiles',
     deliverables: [
       'Sistema ERP/CRM funcional y adaptado',
       'Capacitación completa del equipo',

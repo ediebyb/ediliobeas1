@@ -218,25 +218,26 @@ export default function ContactForm() {
           onChange={(e) => setData((prev) => ({ ...prev, serviceInterest: e.target.value }))}
           className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:border-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary/30 transition-colors duration-200 text-gray-700"
         >
-          <option value="">¿Sobre qué servicio me contactas?</option>
-          <optgroup label="Servicios a la carta">
-            <option value="Google Perfil Empresa">🗺️ Google Perfil Empresa — $130.000</option>
-            <option value="WhatsApp Business Pro">💬 WhatsApp Business Pro — $100.000</option>
-            <option value="Optimización 2 RRSS + IA">📱 Optimización 2 RRSS + IA — $100.000</option>
-            <option value="Página Web Básica">🎯 Página Web Básica — $160.000</option>
+          <option value="">Selecciona un servicio</option>
+          <optgroup label="🤖 Servicios con IA">
+            <option value="Google Perfil Empresa">🗺️ Google Perfil Empresa - $130.000</option>
+            <option value="WhatsApp Business Pro">💬 WhatsApp Business Pro - $100.000</option>
+            <option value="Optimización 2 RRSS + IA">📱 Optimización 2 RRSS + IA - $100.000</option>
+            <option value="Página Web Básica">🎯 Landing Page Básica - $160.000</option>
+            <option value="Pack Posicionamiento">🎯 Pack Posicionamiento - $255.000 (44% Off)</option>
+            <option value="Web Corporativa">🌐 Web Corporativa - Desde $550.000</option>
+            <option value="Fábrica Contenido RRSS + IA">🎬 Fábrica Contenido RRSS + IA - Desde $200K/mes</option>
+            <option value="Gestión Campañas Ads">📊 Gestión Campañas Ads - Desde $250K/mes</option>
           </optgroup>
-          <optgroup label="Pack">
-            <option value="Pack Posicionamiento">📦 Pack Posicionamiento — $255.000 (44% Off)</option>
+          <optgroup label="👥 Proyectos Complejos (Equipo Humano)">
+            <option value="E-commerce Full">🛒 E-commerce Full - Desde $750.000</option>
+            <option value="App Android">📱 App Android - Cotización personalizada</option>
+            <option value="ERP/CRM PyMEs">⚙️ ERP/CRM PyMEs - Cotización personalizada</option>
+            <option value="Otros servicios a medida">🔧 Otros servicios a medida - Cotización personalizada</option>
           </optgroup>
-          <optgroup label="Servicios Estratégicos">
-            <option value="Web Corporativa">🌐 Web Corporativa — Desde $550.000</option>
-            <option value="E-commerce Full">🛒 E-commerce Full — Desde $750.000</option>
-            <option value="Fábrica Contenido RRSS + IA">🎬 Fábrica Contenido RRSS + IA — Desde $200.000/mes</option>
-            <option value="Gestión Campañas Ads">📊 Gestión Campañas Ads — Desde $250.000/mes</option>
-            <option value="App Android">📱 App Android — Cotización</option>
-            <option value="ERP/CRM PyMEs">⚙️ ERP/CRM PyMEs — Cotización</option>
+          <optgroup label="🎁 Gratuito">
+            <option value="Consultoría gratuita 30 min">🎁 Consultoría Gratuita 30 min - $0</option>
           </optgroup>
-          <option value="Consultoría gratuita 30 min">🎁 Solo quiero la consultoría gratuita</option>
           <option value="Otro / No lo sé aún">Otro / No lo sé aún</option>
         </select>
       </div>
