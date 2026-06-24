@@ -49,7 +49,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Ahora multiplica ese número por todos los meses que llevas sin optimizar tu perfil. Eso es lo que ya perdiste. Y la buena noticia es que puedes empezar a recuperarlo en menos de 30 días.</p>
 
 <h2>Conclusión</h2>
-<p>Google Maps no es solo un mapa. Es el canal de adquisición de clientes más poderoso para negocios locales, y la mayoría de las PyMEs en LATAM lo tiene completamente desaprovechado. La diferencia entre aparecer y no aparecer en los primeros tres resultados puede significar cientos de miles de pesos al año en ventas perdidas.</p>
+<p>Google Maps no es solo un mapa. Es el canal de adquisición de clientes más poderoso para negocios locales, y la mayoría de las PyMEs lo tiene completamente desaprovechado. La diferencia entre aparecer y no aparecer en los primeros tres resultados puede significar cientos de miles de pesos al año en ventas perdidas.</p>
 <p>Si todavía no sabes exactamente cuántas llamadas y visitas genera tu perfil de Google Maps cada mes, ese es el primer problema que debes resolver.</p>
     `,
     references: [
@@ -81,8 +81,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'roi-transformacion-digital-pymes',
-    title: 'ROI de la transformación digital para PyMEs: análisis de 150 casos reales en LATAM',
-    excerpt: 'La pregunta que todo dueño de PyME hace antes de invertir en tecnología es siempre la misma: ¿cuánto voy a recuperar? Después de 150 proyectos en 4 países, tenemos la respuesta con números reales.',
+    title: 'ROI de la transformación digital para PyMEs: análisis de 150 casos reales',
+    excerpt: 'La pregunta que todo dueño de PyME hace antes de invertir en tecnología es siempre la misma: ¿cuánto voy a recuperar? Después de 150 proyectos, tenemos la respuesta con números reales.',
     date: '2025-01-08',
     category: 'Transformación Digital',
     aiGenerated: true,
@@ -139,7 +139,7 @@ export const BLOG_POSTS: BlogPost[] = [
 </ul>
 
 <h2>La transformación digital no es un gasto, es una palanca</h2>
-<p>Según la CEPAL (2022), las PyMEs de LATAM que adoptaron herramientas digitales durante la pandemia mostraron una recuperación 2,3 veces más rápida que las que no lo hicieron. La tecnología no reemplaza el trabajo humano — lo multiplica.</p>
+<p>Según la CEPAL (2022), las PyMEs que adoptaron herramientas digitales durante la pandemia mostraron una recuperación 2,3 veces más rápida que las que no lo hicieron. La tecnología no reemplaza el trabajo humano — lo multiplica.</p>
 <p>El mayor riesgo no es invertir en transformación digital. El mayor riesgo es que tu competencia lo haga primero.</p>
     `,
     references: [

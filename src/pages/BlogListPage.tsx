@@ -19,7 +19,7 @@ export default function BlogListPage() {
     <div className="min-h-screen bg-tech-blue">
       <SEOMeta
         title="Blog — Transformación Digital para PyMEs"
-        description="Artículos con respaldo académico sobre marketing digital, automatización y crecimiento para PyMEs en LATAM. Investigación con fuentes referenciadas."
+        description="Artículos con respaldo académico sobre marketing digital, automatización y crecimiento para PyMEs. Investigación con fuentes referenciadas."
         ogUrl="/blog"
       />
       <Navigation />

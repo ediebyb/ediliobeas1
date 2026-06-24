@@ -13,7 +13,7 @@ export const SERVICES: Service[] = [
     icon: MapPin,
     title: 'Google Perfil Empresa',
     problem: '¿Tu competencia aparece primero en Google cuando tus clientes buscan?',
-    executiveSummary: 'El 76% de las búsquedas "cerca de mí" terminan en visita ese mismo día. Si no estás en los 3 primeros resultados de Google Maps, estás regalando clientes a tu competencia. Lo arreglamos en 10 días hábiles.',
+    executiveSummary: 'El 76% de las búsquedas "cerca de mí" terminan en visita ese mismo día. Si no estás en los 3 primeros resultados de Google Maps, estás regalando clientes a tu competencia. Resultados en 15-30 días.',
     fullDescription: 'Optimización completa de tu perfil de Google Mi Negocio para que aparezcas primero cuando tus clientes te buscan. Nombre con keywords locales, estrategia de reseñas para llegar a 4.5+ estrellas, fotos profesionales, publicaciones semanales que el algoritmo premia, y link directo a tu WhatsApp.',
     features: [
       '✓ Control total del perfil como propietario verificado',
@@ -100,7 +100,7 @@ export const SERVICES: Service[] = [
     icon: Layout,
     title: 'Página Web Básica (1 sección)',
     problem: '¿No tienes presencia web o tu web no genera confianza en tus clientes?',
-    executiveSummary: 'Landing page profesional con todo lo que un cliente necesita para contratarte. Lista en 7 días hábiles.',
+    executiveSummary: 'Landing page profesional con todo lo que un cliente necesita para contratarte. Lista en máx. 30 días hábiles.',
     fullDescription: 'La web mínima viable que todo negocio necesita: profesional, rápida y optimizada para móviles. Presentación, servicios, prueba social y botón de WhatsApp para contacto directo.',
     features: [
       '✓ Diseño profesional adaptado a tu marca',
@@ -160,7 +160,7 @@ export const SERVICES: Service[] = [
     icon: Globe,
     title: 'Pág. Web Corporativa (6 secciones)',
     problem: '¿Tu negocio necesita presencia web completa y profesional?',
-    executiveSummary: 'Sitio web corporativo de 6 secciones con SEO técnico y diseño a medida. El sitio que hace que tus clientes confíen antes de llamarte. Entrega en 25 días hábiles.',
+    executiveSummary: 'Sitio web corporativo de 6 secciones con SEO técnico y diseño a medida. El sitio que hace que tus clientes confíen antes de llamarte. Entrega en 45-60 días hábiles.',
     fullDescription: 'Desarrollo web corporativo completo: diseño personalizado, SEO técnico, Google Analytics, formulario de contacto y versión mobile perfecta.',
     features: [
       '✓ 6 secciones: Inicio, Servicios, Sobre mí, Testimonios, Blog, Contacto',
@@ -189,7 +189,7 @@ export const SERVICES: Service[] = [
     icon: ShoppingCart,
     title: 'Pág. Web E-commerce Full',
     problem: '¿Quieres vender tus productos directamente por internet las 24 horas?',
-    executiveSummary: 'Tienda online completa con pasarela de pagos, inventario y checkout optimizado. Tu tienda vende 24/7. Entrega en 30 días hábiles.',
+    executiveSummary: 'Tienda online completa con pasarela de pagos, inventario y checkout optimizado. Tu tienda vende 24/7. Entrega en 45-60 días hábiles.',
     fullDescription: 'Tienda online: catálogo, pasarela de pagos (WebPay, PayPal, Mercado Pago), inventario, panel de pedidos y checkout optimizado para maximizar conversión.',
     features: [
       '✓ Catálogo de productos con fotos, precios y descripción',

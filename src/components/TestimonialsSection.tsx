@@ -160,7 +160,7 @@ export default function TestimonialsSection() {
 
           <motion.p variants={fadeInUp} className="text-white/70 max-w-2xl mx-auto text-lg">
 
-            Más de 80 empresas han transformado su negocio con mi ayuda.
+            Más de 80 empresas han transformado su negocio con consultoría especializada.
 
           </motion.p>
 
