@@ -15,13 +15,13 @@ interface Slide {
 const slides: Slide[] = [
   {
     title: 'Sistemas, Webs y Estrategias que Venden por Ti',
-    subtitle: 'Digitaliza tu PyME sin lenguaje técnico complicado. Si tu competencia te gana en internet, yo equilibro la balanza — con tecnología accesible y estrategias que traen clientes a tu puerta o WhatsApp.',
+    subtitle: 'Digitaliza tu PyME sin lenguaje técnico complicado. Si tu competencia te gana en internet, equilibramos la balanza con tecnología accesible y estrategias que traen clientes a tu puerta o WhatsApp.',
     cta: 'Agenda tu Diagnóstico Digital Gratis (30 min)',
     icon: TrendingUp,
   },
   {
     title: '¿Tu negocio vive en tu cabeza, en un Excel y en WhatsApp?',
-    subtitle: 'Ese modelo tiene un techo. Cuando pasas de 10 a 100 clientes, el caos inicia. Yo instalo el ecosistema que escala tu operación sin depender de ti.',
+    subtitle: 'Ese modelo tiene un techo. Cuando pasas de 10 a 100 clientes, el caos inicia. Se instala el ecosistema que escala la operación sin depender de una sola persona.',
     stats: [
       { value: '+40%', label: 'ventas en 90 días (clientes reportados)' },
       { value: '15h+', label: 'recuperadas/semana por automatización' },

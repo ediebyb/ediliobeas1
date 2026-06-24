@@ -78,7 +78,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-500">Ubicación</p>
-                    <p className="text-brand-dark font-medium">Chile — Atención en toda LATAM</p>
+                    <p className="text-brand-dark font-medium">Servicio 100% online</p>
                   </div>
                 </li>
               </ul>

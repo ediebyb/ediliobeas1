@@ -249,7 +249,7 @@ export default function ServicesSection() {
         </motion.div>
 
         <div className="text-center text-sm text-gray-500 mt-6">
-          * Precios en CLP sin impuestos. Para clientes fuera de Chile se convierten a USD. Los valores finales pueden variar según las necesidades específicas de cada proyecto.
+          * Precios en CLP sin impuestos. Para clientes fuera de Chile se convierten a USD.
         </div>
       </div>
     </section>

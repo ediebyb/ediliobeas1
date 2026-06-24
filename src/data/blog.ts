@@ -3,8 +3,8 @@ import type { BlogPost } from '@/types'
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'por-que-pymes-pierden-clientes-google-maps',
-    title: '¿Por qué el 73% de las PyMEs en LATAM pierde clientes por no estar en Google Maps?',
-    excerpt: 'Cuando un cliente potencial busca tu negocio en Google y no te encuentra, ese cliente no desaparece — se va directo a tu competencia. Descubre por qué el perfil de Google Maps es la herramienta de ventas más subutilizada por las PyMEs en LATAM.',
+    title: '¿Por qué el 73% de las PyMEs pierde clientes por no estar en Google Maps?',
+    excerpt: 'Cuando un cliente potencial busca tu negocio en Google y no te encuentra, ese cliente no desaparece — se va directo a tu competencia. Descubre por qué el perfil de Google Maps es la herramienta de ventas más subutilizada por las PyMEs.',
     date: '2025-01-15',
     category: 'Marketing Digital',
     aiGenerated: true,
@@ -12,7 +12,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: `
 <h2>El momento en que pierdes un cliente sin saberlo</h2>
 <p>Son las 8:47 PM. Un potencial cliente busca en su teléfono "restaurante cerca de mí" o "dentista en Santiago centro". Google le muestra tres opciones con fotos, reseñas y horarios. Tu negocio no aparece. Ese cliente elige uno de los tres resultados y probablemente nunca sabrás que existió.</p>
-<p>Este escenario se repite millones de veces al día en toda LATAM. Según datos de BrightLocal (2024), el <strong>78% de las búsquedas locales en dispositivos móviles resultan en una visita física o llamada telefónica dentro de las 24 horas</strong>. La pregunta no es si tus clientes te buscan en Google — es si te encuentran.</p>
+<p>Este escenario se repite millones de veces al día en mercados hispanohablantes. Según datos de BrightLocal (2024), el <strong>78% de las búsquedas locales en dispositivos móviles resultan en una visita física o llamada telefónica dentro de las 24 horas</strong>. La pregunta no es si tus clientes te buscan en Google — es si te encuentran.</p>
 
 <h2>El costo real de no estar optimizado</h2>
 <p>Muchos dueños de PyME piensan que "estar en Google" es suficiente. Crear un perfil básico de Google Mi Negocio no es lo mismo que estar optimizado. La diferencia entre un perfil básico y uno optimizado puede representar:</p>
@@ -23,7 +23,7 @@ export const BLOG_POSTS: BlogPost[] = [
 </ul>
 <p>Si tu negocio recibe actualmente 20 llamadas al mes desde Google Maps, una optimización correcta puede llevarte a 60-100 llamadas mensuales — sin gastar un peso en publicidad pagada.</p>
 
-<h2>¿Por qué el 73% de las PyMEs en LATAM no está optimizado?</h2>
+<h2>¿Por qué el 73% de las PyMEs no está optimizado?</h2>
 <p>Según un estudio de Think with Google (2023) sobre comportamiento de búsqueda local en mercados emergentes, tres son las razones principales por las que las pequeñas empresas no aprovechan Google Maps:</p>
 <ul>
   <li><strong>Desconocimiento:</strong> El 41% de los dueños de PyME no sabe que existe la posibilidad de optimizar su perfil más allá de ingresar nombre y dirección.</li>
